@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Avaliação Parcial - Programação Web I</title>
+
+  <!-- Fonte bonita e moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- AGORA: mesmo nível do HTML -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="bg-gradient"></div>
+
+  <main class="container">
+    <header class="topbar">
+      <div class="topbar-left">
+        <span class="pill">Parcial PW I</span>
+        <h1>Formulário de Exercícios em JavaScript</h1>
+        <p class="descricao">
+          Avaliação prática baseada no exercício
+          <strong>javascript_exer_iniciante_05112025</strong>.
+        </p>
+      </div>
+      <div class="topbar-right">
+        <div class="tag-status">Online</div>
+        <span class="aluno-nome">Aluno(a): <span>Emilly Caroline</span></span>
+      </div>
+    </header>
+
+    <section class="grid-cards">
+      <!-- 1ª QUESTÃO -->
+      <section class="card">
+        <div class="card-header">
+          <span class="badge">1ª questão</span>
+          <h2>Capturar nome do usuário</h2>
+        </div>
+        <p class="card-text">
+          Peça o nome com <code>prompt()</code> e exiba o resultado na área
+          <code>#saida1</code>.
+        </p>
+        <button id="btn-q1">Executar 1ª questão</button>
+        <div id="saida1" class="saida" aria-live="polite"></div>
+      </section>
+
+      <!-- 2ª QUESTÃO -->
+      <section class="card">
+        <div class="card-header">
+          <span class="badge">2ª questão</span>
+          <h2>Cidade e idade</h2>
+        </div>
+        <p class="card-text">
+          Use <code>prompt()</code> para solicitar cidade e idade e exiba as
+          informações em <code>#saida2</code>.
+        </p>
+        <button id="btn-q2">Executar 2ª questão</button>
+        <div id="saida2" class="saida" aria-live="polite"></div>
+      </section>
+
+      <!-- 3ª QUESTÃO -->
+      <section class="card card-full">
+        <div class="card-header">
+          <span class="badge">3ª questão</span>
+          <h2>Soma de dois números</h2>
+        </div>
+        <p class="card-text">
+          Digite os valores nos campos <code>#n1</code> e <code>#n2</code> e
+          clique em <strong>Somar</strong> para exibir o resultado em
+          <code>#saida3</code>.
+        </p>
+
+        <div class="inputs-linha">
+          <div class="campo">
+            <label for="n1">Número 1</label>
+            <input type="number" id="n1" placeholder="Ex.: 10" />
+          </div>
+          <div class="campo">
+            <label for="n2">Número 2</label>
+            <input type="number" id="n2" placeholder="Ex.: 25" />
+          </div>
+        </div>
+
+        <button id="btn-q3">Somar</button>
+        <div id="saida3" class="saida" aria-live="polite"></div>
+      </section>
+
+      <!-- 4ª QUESTÃO -->
+      <section class="card">
+        <div class="card-header">
+          <span class="badge">4ª questão</span>
+          <h2>Verificar maioridade</h2>
+        </div>
+        <p class="card-text">
+          Informe a idade no campo <code>#idade</code> e o sistema dirá se você é
+          maior ou menor de idade, exibindo em <code>#saida4</code>.
+        </p>
+
+        <div class="campo">
+          <label for="idade">Idade</label>
+          <input type="number" id="idade" min="0" placeholder="Ex.: 18" />
+        </div>
+
+        <button id="btn-q4">Verificar idade</button>
+        <div id="saida4" class="saida" aria-live="polite"></div>
+      </section>
+
+      <!-- 5ª QUESTÃO -->
+      <section class="card">
+        <div class="card-header">
+          <span class="badge">5ª questão</span>
+          <h2>Lista de cargos</h2>
+        </div>
+        <p class="card-text">
+          Use o array <code>cargos = []</code> e apresente os cargos em lista na
+          área <code>#saida10</code>.
+        </p>
+
+        <button id="btn-q5">Mostrar cargos</button>
+        <div id="saida10" class="saida" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <span>Programação Web I • Avaliação Parcial</span>
+      <span class="footer-detail">Desenvolvido em JavaScript, HTML e CSS</span>
+    </footer>
+  </main>
+
+  <!-- AQUI é o pulo do gato: mesmo nível -->
+  <script src="index.js"></script>
+</body>
+</html>
